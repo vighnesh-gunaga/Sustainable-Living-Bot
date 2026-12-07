@@ -1,0 +1,29 @@
+
+# Python
+.venv/
+**/.venv/
+__pycache__/
+*.pyc
+.env
+**/.env
+
+# Node.js
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+
+# Java / Maven
+target/
+**/target/
+
+# IDE
+.idea/
+.vscode/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
