@@ -27,3 +27,9 @@ target/
 # OS
 .DS_Store
 Thumbs.db
+# Backup files
+react-frontend-backup-before-update/
+react-frontend-backup.zip
+**/*.zip
+**/auth-temp/
+*.backup
